@@ -1,0 +1,5 @@
+{
+  "name": "AprendeLocal",
+  "description": "An offline repository for teachers to upload and manage educational content. Students can access materials with passwords provided by their teachers. Designed for environments without internet access.",
+  "requestFramePermissions": []
+}
